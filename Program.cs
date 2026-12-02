@@ -38,6 +38,11 @@
             #region Question 2 (c)
             // c.What members are inherited by ExpressShipment? TrackCode is inherited by ExpressShipment
             #endregion
+            #region Question 2 (d)
+            // d.Why is inheritance better than duplicating the same code in multiple classes?
+            // because it promotes code reusability and maintainability.
+
+            #endregion
             #endregion
 
         }
