@@ -30,6 +30,10 @@
             #region Question 2 (a)
             // a.Which class is the parent class? Shipment is the parent class
             #endregion
+
+            #region Question 2 (b)
+            // b. Which class is the child class?  ExpressShipment is the child class
+            #endregion
             #endregion
 
         }
