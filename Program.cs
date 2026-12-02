@@ -1,5 +1,13 @@
 ﻿namespace oopsession02
 {
+    public class Shipment 
+    {
+        public string TrackCode { get; set; }
+    }
+    public class ExpressShipment : Shipment
+    {
+        public decimal ExtraFee { get; set; }
+    }
     class Program
     {
         static void Main()
@@ -17,6 +25,10 @@
             // b.Why are classes more suitable than structs for large applications?
             // Classes are more suitable for large applications because they support inheritance and polymorphism,
             // which allows for code reuse and flexibility.
+            #endregion
+
+            #region Question 2 (a)
+            // a.Which class is the parent class? Shipment is the parent class
             #endregion
             #endregion
 
