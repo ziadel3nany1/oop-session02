@@ -34,6 +34,10 @@
             #region Question 2 (b)
             // b. Which class is the child class?  ExpressShipment is the child class
             #endregion
+
+            #region Question 2 (c)
+            // c.What members are inherited by ExpressShipment? TrackCode is inherited by ExpressShipment
+            #endregion
             #endregion
 
         }
