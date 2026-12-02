@@ -12,6 +12,12 @@
             // a struct is a value type, stored on the stack and accessed directly, cannothave inheritance and polymorphism
 
             #endregion
+
+            #region Question 1 (b)
+            // b.Why are classes more suitable than structs for large applications?
+            // Classes are more suitable for large applications because they support inheritance and polymorphism,
+            // which allows for code reuse and flexibility.
+            #endregion
             #endregion
 
         }
